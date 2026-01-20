@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/static/css/style.css" />
+    <link rel="stylesheet" href="/static/css/general.css" />
+</head>
+<script src="/static/js/search_bar.js"></script>
+<script src="/static/js/bestsellers.js"></script>
+
+<body>
+    <nav class="navigation">
+        <div class="navigation-container">
+            <b class="nom-site"><a href="{{ url_for('home') }}"> Shelf Society </a></b>
+                <div >
+                    <a href="{{ url_for('basket') }}">
+                        <button class="cart-button">
+                            Basket
+                        </button>
+                    </a>
+
+                </div>
+
+            <div class="search-bar">
+                <div class="state-layer">
+                    <div class="leading-icon">
+                         <div class="container">
+                             <div class="state-layer1">
+                                 <img class="icon" id="menu-search" alt="" src="/datas/menu-icon.png">
+                             </div>
+                         </div>
+                         <div class="list-option">
+                             <div class="option"> Recherche par:
+                                 <ul id="genre" class="type">Genre</ul>
+                                 <ul id="titre" class="type">Titre</ul>
+                                 <ul id="isbn" class="type">ISBN</ul>
+                                 <ul id="auteur" class="type">Auteur</ul>
+                             </div>
+                         </div>
+                     </div>
+                    <div class="content">
+                        <label>
+                            <input id="search-result" type="text" placeholder="Search by author, isbn, title, genre">
+                        </label>
+                        <div class="suggestion"><ul id="result"></ul></div>
+                    </div>
+                    <div class="trailing-elements">
+                        <div class="leading-icon">
+                            <div class="container">
+                                <div class="state-layer1">
+                                    <a id="search-icon" href="{{ url_for('search_results') }}" >
+                                        <img class="icon" alt="" src="/datas/search-icon.png">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-option">
+                <div class="tab-3">
+                    <div class="state-layer3">
+                        <div class="tab-contents">
+                            <a href="{{ url_for('home') }}"> Home</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-4">
+                    <div class="state-layer3">
+                        <div class="tab-contents">
+                            <a id="bestsellers" href="{{ url_for('search_results') }}"> Bestsellers</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</body>
+</html>

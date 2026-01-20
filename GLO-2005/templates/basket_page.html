@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  	<meta charset="utf-8">
+  	<meta name="viewport" content="initial-scale=1, width=device-width">
+	<title>Basket</title>
+
+  	<link rel="stylesheet"  href="/static/css/basket_page.css" />
+	<link rel="stylesheet"  href="/static/css/general.css" />
+	<link rel="stylesheet"  href="/static/css/style.css" />
+  	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" />
+</head>
+
+<script src="/static/js/adjust_layout.js"></script>
+<script src="../static/js/basket_page.js"></script>
+
+<body>
+	{% include 'navigation.html'  %}
+		<div class="basket-page">
+			<div class="page-heading">
+				<div class="items"> </div>
+				<b class="basket-text">Basket</b>
+				<div class="divider"></div>
+			</div>
+	
+			<div class="order-container">
+	
+				<div class="books-container" id="books-container">
+					<div class="book-container">
+	
+					</div>
+				</div>
+	
+				<div class="summary">
+					<div class="order-summary">Order summary</div>
+				
+					<div class="summary-row" id="subtotal">
+						<div class="label">Subtotal</div>
+						<div class="price">$50.97</div>
+					</div>
+				
+					<div class="summary-row" id="shipping">
+						<div class="label">Shipping</div>
+						<div class="price">$3.99</div>
+					</div>
+				
+					<div class="summary-row" id="tax">
+						<div class="label">Tax</div>
+						<div class="price">$2.55</div>
+					</div>
+				
+					<div class="summary-row total-row" id="total-price">
+						<div class="label">Total</div>
+						<div class="price total-price">$57.51</div>
+					</div>
+				
+					<a href="{{ url_for('checkout') }}" class="button-payment" role="button">
+						<div class="continue-to-payment" id="continue-to-payment">Continue to payment</div>
+						<img class="icon" alt="" src="../datas/arrow-icon.png">
+					</a>
+				</div>
+			</div>
+		</div>
+</body>
+</html>

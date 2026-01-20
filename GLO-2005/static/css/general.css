@@ -1,0 +1,267 @@
+/**
+Créer l'entête qui se répète sur chaque page du site
+Auteur : Lydiane
+**/
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+	width: 100%;
+	overflow-x: hidden;
+}
+
+.home-page {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 100px;
+    box-sizing: border-box;
+	/*background-color: #fff;*/
+	background:transparent;
+  	text-align: left;
+  	font-size: 16px;
+  	/*color: #49454f;*/
+  	font-family: Arial, sans-serif;
+}
+.nom-site {
+  	position: absolute;
+  	top: 23px;
+  	left: 75px;
+  	font-size: 72px;
+  	letter-spacing: -0.03em;
+  	line-height: 120%;
+  	font-family: Arial, sans-serif;
+  	color: rgba(73, 69, 79, 0.8);
+  	text-align: left;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+.basket {
+  	position: absolute;
+  	top: calc(50% - 12.5px);
+  	left: calc(50% - 25px);
+  	letter-spacing: 0.15px;
+  	line-height: 24px;
+  	font-weight: 500;
+}
+.cart-button {
+  	position: absolute;
+  	top: 44px;
+  	right: 186px;
+  	border-radius: 8px;
+  	background-color: #f0efeb;
+  	width: 126px;
+  	height: 48px;
+  	overflow: hidden;
+  	font-size: 16px;
+  	color: rgba(73, 69, 79);
+	cursor: pointer;
+}
+.icon {
+  	width: 24px;
+  	position: relative;
+  	height: 24px;
+	cursor: pointer;
+}
+.state-layer1 {
+  	display: flex;
+  	flex-direction: row;
+	flex-wrap: wrap;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 8px;
+}
+.container {
+  	border-radius: 100px;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: row;
+  	align-items: center;
+  	justify-content: center;
+}
+.leading-icon {
+  	width: 48px;
+  	height: 48px;
+  	display: flex;
+	justify-content: center;
+}
+.option{
+	display: none;
+	position: relative;
+	z-index: 1000;
+	background-color: #f0efeb;
+	text-wrap: nowrap;
+}
+.option ul{
+	background-color: #f0efeb;
+	padding: 0;
+	margin: 0;
+	justify-self: center;
+	cursor: pointer;
+}
+.list-option{
+	margin: 0;
+	padding: 0;
+	background-color: #f0efeb;
+	font-size: 20px;
+}
+.supporting-text {
+  	position: relative;
+  	line-height: 28px;
+	cursor: pointer;
+	color: black;
+}
+.content {
+  	align-self: stretch;
+  	flex: 1;
+  	flex-direction: row;
+  	align-items: center;
+	overflow: visible;
+}
+.trailing-elements {
+  	display: flex;
+  	flex-direction: row;
+  	align-items: center;
+  	justify-content: flex-end;
+}
+.state-layer {
+  	align-self: stretch;
+  	flex: 1;
+  	background-color: rgba(255, 255, 255, 0);
+  	display: flex;
+  	flex-direction: row;
+  	align-items: center;
+  	justify-content: flex-start;
+  	padding: 4px;
+  	gap: 4px;
+}
+.search-bar {
+  	position: absolute;
+  	top: 37px;
+  	left: 588px;
+  	border-radius: 28px;
+  	background-color: #f0efeb;
+  	width: 664px;
+  	height: 61px;
+  	display: flex;
+  	flex-direction: row;
+  	align-items: center;
+  	justify-content: flex-start;
+  	min-width: 360px;
+  	max-width: 720px;
+  	text-align: left;
+}
+.tab-contents {
+  	flex: 1;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: row;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 14px 0px;
+}
+.state-layer3 {
+  	align-self: stretch;
+  	flex: 1;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	justify-content: flex-end;
+  	padding: 0px 16px;
+}
+.menu-option{
+	background-color: #ffffff;
+}
+.tab-3 {
+  	position: absolute;
+  	height: 31.2%;
+  	width: 8.33%;
+  	top: 65.66%;
+  	right: 54.17%;
+  	bottom: 3.14%;
+  	left: 40.5%;
+  	background-color: #eeeff1;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	justify-content: flex-end;
+}
+.tab-4 {
+  	position: absolute;
+  	height: 31.2%;
+  	width: 8.33%;
+  	top: 65.66%;
+  	right: 45.83%;
+  	bottom: 3.14%;
+  	left: 49.83%;
+  	background-color: #eeeff1;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	justify-content: flex-end;
+}
+.navigation {
+  	position: absolute;
+  	width: 100%;
+  	top: 0px;
+  	right: 0px;
+  	left: 0px;
+  	height: 184px;
+  	text-align: center;
+  	font-size: 22px;
+  	font-family: Roboto;
+	background-color: #ffffff;
+	z-index: 1000;
+}
+a{
+	text-decoration: none;
+    cursor: pointer;
+	color: black;
+}
+.navigationButton {
+    position: relative;
+  	line-height: 28px;
+	cursor: pointer;
+}
+#navigationBar{
+	position: relative;
+	z-index: 1000;
+}
+#search-result {
+	border: none;
+	background-color: inherit;
+	width: 95%;
+	height: 60%;
+	padding: 5px;
+	margin: 5px;
+	margin-left: 30px;
+	outline: none;
+	font-size: 16px;
+}
+.suggestion{
+	position: relative;
+	overflow: visible;
+	z-index: 1000;
+	background-color: #f0efeb;
+}
+#result{
+	margin-top: 0;
+	padding-inline-start: 20px;
+	overflow-x: hidden;
+	overflow-y: visible;
+	z-index: inherit;
+	background-color: inherit;
+}
+#result li {
+	list-style-type: none;
+	cursor: pointer;
+}

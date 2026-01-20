@@ -1,0 +1,214 @@
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.basket-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 204px;
+    max-width: 1100px;
+}
+
+.page-heading {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #e6e6e6;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+.basket-text {
+    font-size: 48px;
+    color: rgba(0, 0, 0, 0.6);
+    text-align: center;
+}
+
+.items {
+    font-weight: 300;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: right;
+}
+
+
+.order-container {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: flex-start;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.book-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f0efeb;
+    border: 2px solid #e6e6e6;
+    border-radius: 24px;
+    padding: 20px;
+    width: 100%;
+    margin-bottom: 20px;
+    gap: 20px;
+    flex: 1;
+    max-width: 95%;
+}
+
+.book-title {
+    flex-grow: 1;
+    min-width: 150px;
+    font-weight: 600;
+    white-space: nowrap; 
+    overflow: hidden;
+}
+
+.price-div {
+    min-width: 80px; 
+    text-align: center;
+}
+
+.input-field {
+    min-width: 100px; 
+    text-align: center;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    background-color: #fff;
+    border: 2px solid rgba(0, 0, 0, 0.06);
+    padding: 5px 10px;
+}
+
+.input-field select {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.nocover-icon {
+    width: 80px;
+    height: 100px;
+    object-fit: cover;
+}
+.order-summary {
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 10px;
+    position: relative;
+    top: -5px; 
+}
+
+.summary {
+    background-color: #f0efeb;
+    border: 2px solid #e6e6e6;
+    border-radius: 24px;
+    padding: 20px;
+    width: 35%; 
+    min-width: 300px;
+    margin-left: 20px; 
+    flex: 0 0 35%;
+    max-width: 35%;
+}
+
+.summary div {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+}
+
+.summary .price {
+    text-align: right;
+    min-width: 80px;
+}
+
+@media (max-width: 768px) {
+    .order-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .summary {
+        width: 100%;
+        margin-left: 0; 
+        margin-top: 20px;
+    }
+}
+
+.button-payment {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #6d6d6d;
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+    cursor: pointer;
+}
+.continue-to-payment {
+    flex-grow: 1;
+    text-align: center;
+}
+.button img {
+    width: 30px;
+    height: 30px;
+    margin-left: 10px; 
+}
+
+@media (max-width: 768px) {
+    .basket-text {
+        font-size: 36px;
+    }
+
+    .order-container {
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .book-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .summary {
+        width: 95%;
+        margin-left: 0; 
+        margin-top: 20px;
+    }
+	.book-title {
+        text-align: center;
+        width: 100%;
+    }
+}
+.input-field input {
+    width: 35px;
+    height: 20px;
+    font-size: 14px;
+    padding: 2px;
+    text-align: center;
+}
+.delete-icon {
+    width: 20px;
+    cursor: pointer;
+}
+
+.delete-book {
+    margin-top: 10px;
+}

@@ -1,0 +1,23 @@
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.order-confirmation {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.confirmation-text {
+    font-size: 36px;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.confirmation-subtext {
+    font-size: 36px;
+    color: #555;
+}

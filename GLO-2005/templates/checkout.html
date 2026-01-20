@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="initial-scale=1, width=device-width" />
+  <title>Checkout</title>
+
+  <link rel="stylesheet" href="/static/css/checkout.css" />
+  <link rel="stylesheet" href="/static/css/general.css" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap" />
+</head>
+
+<script src="/static/js/search_bar.js"></script>
+<script src="/static/js/checkout.js" defer></script>
+
+<body>
+  {% include 'navigation.html' %}
+
+  <div class="checkout-page">
+    <div class="page-heading">
+      <b class="checkout-text">Checkout</b>
+      <div class="divider"></div>
+    </div>
+
+    <div class="order-container">
+      <!-- Shipping Form -->
+      <div class="form-section">
+        <h2>🞄 Add Address</h2>
+
+        <div class="form-group">
+          <input type="text" placeholder="First Name" id="firstName" />
+          <input type="text" placeholder="Last Name" id="lastName" />
+        </div>
+
+        <div class="form-group">
+          <input type="email" placeholder="Email" id="email" />
+        </div>
+
+        <div class="form-group">
+            <input type="text" placeholder="Phone Number" id="phone" />
+        </div>
+
+        <div class="form-group">
+          <input type="text" placeholder="Street Address" id="street" />
+        </div>
+
+        <div class="form-group">
+          <input type="text" placeholder="Apt Number" id="apt" />
+          <input type="text" placeholder="State" id="state" />
+          <input type="text" placeholder="Zip" id="zip" />
+        </div>
+
+        <div class="form-group">
+          <input type="text" placeholder="Other comment" id="comment" />
+        </div>
+
+        <div class="form-actions">
+            <button class="cancel-btn" id="cancel-btn">Cancel</button>
+        </div>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="summary">
+        <button id="place-order-btn" class="save-btn">Place Order</button>
+
+        <p class="checkout-note">
+          By placing your order, you agree to our company
+          <a href="#">Privacy policy</a> and <a href="#">Conditions of use</a>.
+        </p>
+
+        <div class="order-summary">Order Summary</div>
+
+        <div class="summary-row">
+          <div class="label">Items (<span id="item-count">0</span>)</div>
+          <div class="price">$<span id="items-total">0.00</span></div>
+        </div>
+
+        <div class="summary-row">
+          <div class="label">Shipping and handling:</div>
+          <div class="price">$<span id="shipping">0.00</span></div>
+        </div>
+
+        <div class="summary-row">
+          <div class="label">Tax:</div>
+          <div class="price">$<span id="tax">0.00</span></div>
+        </div>
+
+        <div class="summary-row total-row">
+          <div class="label">Order Total:</div>
+          <div class="price">$<span id="order-total">0.00</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

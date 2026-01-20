@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <title>Purchase Confirmation</title>
+    <link rel="stylesheet" href="/static/css/general.css" />
+    <link rel="stylesheet" href="/static/css/book_page.css" />
+    <link rel="stylesheet" href="/static/css/purchase_confirmation.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" />
+</head>
+  <script src="/static/js/adjust_layout.js"></script>
+<body>
+
+
+    {% include 'navigation.html'  %}
+    <div class="book-page">
+        <div class="page-heading">
+            <div class="items"> </div>
+				<b class="basket-text">Order Confirmation</b>
+            <div class="divider"></div>
+        </div>
+    <div class="order-confirmation">
+      <h1 class="confirmation-text">Thank you!</h1>
+      <h1 class="confirmation-subtext">A confirmation email has been sent to you.</h1>
+    </div>
+
+  </div>
+  <script src="/static/js/book_summary.js"></script>
+  <script>
+    sessionStorage.removeItem("commande_id");
+    sessionStorage.removeItem("selectedCommande");
+  </script>
+</body>
+</html>

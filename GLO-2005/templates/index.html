@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  	<meta charset="utf-8">
+  	<meta name="viewport" content="initial-scale=1, width=device-width">
+	<title>Home</title>
+
+	<link rel="stylesheet" href="/static/css/general.css" />
+  	<link rel="stylesheet" href="/static/css/style.css" />
+
+</head>
+
+
+<script src="/static/js/adjust_layout.js"></script>
+<script src="/static/js/bestsellers.js"></script>
+
+
+<body>
+	{% include 'navigation.html'  %}
+
+  	<div>
+    		<div class="home-page-child">
+    		</div>
+    		<div class="home-page-item">
+    		</div>
+    		<img class="image-1-icon" alt="" src="/datas/image-1.png">
+			<div class="info">
+    		<div class="shop-now-our">Shop now our bestsellers</div>
+    		<b class="build-your-library">Build your library</b>
+			<a href="{{ url_for('search_results') }}">
+				<button id="view-all" class="button">View all</button>
+			</a>
+			</div>
+  	</div>
+</body>
+</html>

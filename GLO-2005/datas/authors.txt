@@ -1,0 +1,35 @@
+1, Herman Melville
+2, Charlotte Brontë
+3, Oscar Wilde
+4, Guy de Maupassant
+5, Gabriel García Márquez
+6, Stephen King
+7, J.K. Rowling
+8, Jane Austen
+9, Émile Zola
+10, Mary Shelley
+11, Orson Scott Card
+12, Ray Bradbury
+13, Arthur Conan Doyle
+14, George Orwell
+15, Mark Twain
+16, C.S. Lewis
+17, J.D. Salinger
+18, Leo Tolstoy
+19, Albert Camus
+20, Miguel de Cervantes
+21, Franz Kafka
+22, Aldous Huxley
+23, Jack London
+24, Bram Stoker
+25, Gustave Flaubert
+26, James Joyce
+27, Emily Brontë
+28, Fyodor Dostoevsky
+29, Victor Hugo
+30, Charles Baudelaire
+31, F. Scott Fitzgerald
+32, Leon Tolstoy
+33, Harper Lee
+34, Antoine de Saint-Exupéry
+35, J.R.R. Tolkien

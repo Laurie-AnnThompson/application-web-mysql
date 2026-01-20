@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <title>Book</title>
+    <link rel="stylesheet" href="/static/css/general.css" />
+    <link rel="stylesheet" href="/static/css/book_page.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" />
+</head>
+  <script src="/static/js/adjust_layout.js"></script>
+<body>
+
+
+    {% include 'navigation.html'  %}
+    <div class="book-page">
+        <div class="page-heading">
+            <div class="items"> </div>
+				<b class="basket-text">Book Summary</b>
+            <div class="divider"></div>
+        </div>
+    <div class="book-summary-container">
+      <img id="coverImage" class="cover-image" alt="Couverture du livre" />
+      <div class="book-info-1">
+          <div class="book-info-2">
+            <h2 id="bookTitle" class="book-title"></h2>
+              <div class="book-info-3">
+                <p id="bookAuthor" class="book-author"></p>
+                <p id="bookPublisher" class="book-publisher"></p>
+                <p id="bookYear" class="book-year"></p>
+                <p id="bookGenre" class="book-genre"></p>
+                <p id="bookISBN" class="book-isbn"></p>
+                <p id="bookPrice" class="book-price"></p>
+              </div>
+          </div>
+          <div class="purchase-section">
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="1" value="1" />
+            <button id="addToCartBtn">Add to Cart</button>
+          </div>
+      </div>
+    </div>
+  </div>
+  <script src="/static/js/book_summary.js"></script>
+</body>
+</html>

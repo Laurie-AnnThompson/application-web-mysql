@@ -1,0 +1,79 @@
+/**
+Créer la page d'acceuil
+Auteur : Lydiane
+**/
+.home-page-child {
+  	position: absolute;
+  	top: 197px;
+  	left: 300px;
+  	border-radius: 12px;
+  	background-color: rgba(255, 232, 214, 0.6);
+  	width: 1275px;
+  	height: 354px;
+}
+.home-page-item {
+  	position: absolute;
+  	top: 317px;
+  	left: 1294px;
+  	border-radius: 50%;
+  	background-color: #ffe3e0;
+  	width: 324px;
+  	height: 324px;
+}
+.image-1-icon {
+	position: absolute;
+  	top: 211px;
+    left: 668px;
+    width: 688.2px;
+    height: 389px;
+    object-fit: cover;
+}
+.shop-now-our {
+  	position: absolute;
+  	top: 406px;
+  	left: 146px;
+  	line-height: 140%;
+  	color: #000;
+  	display: inline-block;
+  	width: 602px;
+  	height: 34px;
+}
+.build-your-library {
+  	position: absolute;
+  	top: 317px;
+  	left: 146px;
+  	font-size: 48px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: inline-block;
+  	color: rgba(0, 0, 0, 0.8);
+  	width: 655px;
+  	height: 58px;
+}
+.button1 {
+  	position: relative;
+  	line-height: 100%;
+}
+.button {
+  	position: absolute;
+  	top: 459px;
+  	left: 146px;
+  	border-radius: 8px;
+  	background-color: rgba(73, 69, 79, 0.8);
+  	border: 1px solid #2c2c2c;
+  	box-sizing: border-box;
+  	width: 115px;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: row;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	color: #f5f5f5;
+	cursor: pointer;
+}
+
+.info {
+    position: absolute;
+    left: 250px;
+}
